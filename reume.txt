@@ -1,0 +1,182 @@
+%-------------------------
+% Resume in Latex
+% Modified with Avinash Panchal's Information
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+%----------PAGE STYLE----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{12pt}
+
+%----------MARGINS----------
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+%----------SECTION FORMAT----------
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%----------CUSTOM COMMANDS----------
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small\textbf{#1} & #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%% RESUME STARTS HERE %%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Avinash Panchal} \\ \vspace{1pt}
+    \small Mumbai, India $|$ 
+    \href{mailto:avinsh0702panchal@gmail.com}{\underline{avinsh0702panchal@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/avinash-panchal}{\underline{linkedin.com/in/avinash-panchal}} $|$
+    \href{https://github.com/avinashpanchal123}{\underline{github.com/avinashpanchal123}} $|$
+    \href{https://avinash-panchal-portfolio.vercel.app/}{\underline{Portfolio}}
+\end{center}
+
+%-----------PROFILE-----------
+\section{Profile}
+\resumeSubHeadingListStart
+\resumeItem{Results-driven Software Engineer with 3+ years of experience developing full-stack applications and scalable backend platforms. Proficient in Node.js, React, and PostgreSQL, with strong expertise in API architecture, real-time systems, and data processing workflows. Experienced in designing monitoring dashboards, optimizing database performance, and implementing automation features that enhance deployment stability. Possesses a solid understanding of system design principles and production-grade software engineering practices.}
+\resumeSubHeadingListEnd
+
+%-----------WORK EXPERIENCE-----------
+\section{Work Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Senior Software Engineer}{Dec 2024 -- Present}
+{Nexsales Solutions Pvt Ltd.}{}
+\resumeItemListStart
+\resumeItem{Leading the architecture and development of a large-scale data-building platform used for generating targeted client campaigns.}
+\resumeItem{Designed scalable database schemas and optimized query workflows for high-volume data processing.}
+\resumeItem{Defined modular service patterns and integration strategies to support evolving product requirements.}
+\resumeItem{Driving system-level performance optimization across APIs and background jobs.}
+\resumeItem{Managing a team of developers through task planning, code reviews, and release coordination.}
+\resumeItem{Collaborating with stakeholders in product planning and feature scoping.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Senior Software Engineer}{May 2022 -- Sep 2024}
+{Cointab Software Pvt. Ltd.}{}
+\resumeItemListStart
+\resumeItem{Built an automated Git rollback system ensuring zero-downtime deployments during failed releases.}
+\resumeItem{Developed a real-time infrastructure monitoring dashboard tracking CPU, RAM, and storage utilization.}
+\resumeItem{Implemented proactive alerting systems for performance optimization.}
+\resumeItem{Engineered locale-aware number formatting services for international compliance.}
+\resumeItem{Designed a reconciliation version control engine inspired by Git diff methodologies.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+
+\textbf{Languages:} JavaScript, Python, SQL \\
+
+\textbf{Frontend:} React.js, Next.js, HTML, CSS, Tailwind \\
+
+\textbf{Backend:} Node.js, Express.js, REST API Design \\
+
+\textbf{Databases:} PostgreSQL, MySQL \\
+
+\textbf{DevOps \& Infra:} Docker, Redis, Linux, CI/CD \\
+
+\textbf{Concepts:} System Design, Real-time Systems, Performance Optimization, Data Processing Pipelines
+
+}}
+\end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Indian Institute of Technology (IIT) Madras}{Jan 2024 -- Present}
+{B.Sc. in Data Science and Applications}{}
+
+\resumeSubheading
+{Masai School}{Jun 2021 -- Feb 2022}
+{Full Stack Web Development}{}
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{Money Control Application} $|$ \emph{React, Redux, Node.js, Express, MySQL, Tailwind}}{}
+\resumeItemListStart
+\resumeItem{Developed a full-stack personal finance tracker to monitor income and expenses.}
+\resumeItem{Implemented interactive pie charts and bar graphs for financial analytics.}
+\resumeItem{Designed RESTful APIs for transaction management.}
+\resumeItem{Integrated Redux for global state management.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{System Monitoring Dashboard} $|$ \emph{Node.js, Linux, Redis, WebSockets}}{}
+\resumeItemListStart
+\resumeItem{Engineered a real-time monitoring system capturing infrastructure metrics.}
+\resumeItem{Streamed live CPU and memory usage via WebSockets.}
+\resumeItem{Used Redis for in-memory metric buffering.}
+\resumeItem{Built analytics endpoints for performance insights.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
